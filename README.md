@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/27409223/README.1.md)
 # CICD-DEVSECOPS
 
 What is DevSecOps? DevSecOps is a software development methodology that integrates the principles of security into the DevOps model. The DevOps methodology involves the collaboration between development and operations teams to automate the software delivery process, which includes building, testing, and deploying software quickly and efficiently.
